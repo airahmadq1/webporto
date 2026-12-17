@@ -1,0 +1,177 @@
+/* ============================================================
+   SIPOLOGY // NODE-01 — Design Tokens & Base Reset
+   Strictly aligned with PRD Section 07 (Sistem Visual) & 08
+   ============================================================ */
+
+:root {
+  /* Core Palette (PRD Page 9) */
+  --bg-console: #0b100c;
+  --bg-panel: #151d16;
+  --bg-panel-elevated: #1a241b;
+  --bg-panel-subtle: #101611;
+  --bg-hover: #1d281f;
+  --bg-active: #202e22;
+
+  --accent-phosphor: #a9c96a;
+  --accent-phosphor-dim: rgba(169, 201, 106, 0.14);
+  --accent-phosphor-glow: rgba(169, 201, 106, 0.28);
+  --accent-amber: #d6a65c;
+  --accent-amber-dim: rgba(214, 166, 92, 0.14);
+  --accent-danger: #e07b6d;
+  --accent-danger-dim: rgba(224, 123, 109, 0.14);
+
+  --text-primary: #e2e8da;
+  --text-secondary: #b7c2b0;
+  --text-muted: #84917f;
+  --text-inverse: #0b100c;
+
+  --border-subtle: #202d22;
+  --border-default: #29392b;
+  --border-strong: #394f3c;
+  --border-phosphor: rgba(169, 201, 106, 0.52);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Shape (4/8px scale, 5-8px radius) */
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 8px;
+  --gap-shell: 12px;
+  --systembar-h: 52px;
+  --statusbar-h: 34px;
+  --sidebar-w: 248px;
+  --inspector-w: 296px;
+
+  /* Motion (PRD Page 9: 120-180ms hover, 160-220ms panel) */
+  --t-fast: 140ms cubic-bezier(0.2, 0, 0, 1);
+  --t-panel: 200ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Subtle elevation */
+  --shadow-subtle: 0 8px 24px rgba(0, 0, 0, 0.36);
+  --shadow-overlay: 0 20px 56px rgba(0, 0, 0, 0.65);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-console);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Subtle tactical grid backdrop on shell */
+body {
+  background-image:
+    linear-gradient(to right, rgba(169, 201, 106, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(169, 201, 106, 0.025) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Accessible focus ring (PRD Section 08) */
+:focus-visible {
+  outline: 2px solid var(--accent-phosphor);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-console);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #243326;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #354b38;
+}
+
+/* Skip link for keyboard & screen reader users */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 9999;
+  padding: 10px 16px;
+  background: var(--accent-phosphor);
+  color: var(--text-inverse);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  transition: top var(--t-fast);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Reduced motion support (PRD Section 07 & 08) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

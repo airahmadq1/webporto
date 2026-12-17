@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <pattern id="g-av" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18221A" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="g-av-rad" cx="28%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#A9C96A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B100C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#0B100C"/>
+  <rect width="1200" height="750" fill="url(#g-av)"/>
+  <rect width="1200" height="750" fill="url(#g-av-rad)"/>
+
+  <rect x="48" y="42" width="1104" height="44" rx="6" fill="#151D16" stroke="#273729"/>
+  <circle cx="72" cy="64" r="5" fill="#A9C96A"/>
+  <text x="90" y="69" fill="#E2E8DA" font-family="monospace" font-size="14" letter-spacing="1.2">AEROCARE // KONSOL KEPATUHAN MCU AWAK PENERBANGAN</text>
+  <text x="1126" y="69" text-anchor="end" fill="#A9C96A" font-family="monospace" font-size="13">KEPATUHAN KESELAMATAN: 100%</text>
+
+  <rect x="48" y="106" width="430" height="540" rx="8" fill="#111812" stroke="#263628"/>
+  <text x="72" y="140" fill="#84917F" font-family="monospace" font-size="12" letter-spacing="1.1">PEMANTAUAN KESIAPAN KRU PESAWAT</text>
+  <line x1="72" y1="154" x2="454" y2="154" stroke="#1F2D21"/>
+
+  <g transform="translate(263, 358)">
+    <circle r="142" stroke="#223325" stroke-width="1.5"/>
+    <circle r="102" stroke="#2C4230" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <circle r="60" stroke="#3D5940" stroke-width="1.5"/>
+    <line x1="-156" y1="0" x2="156" y2="0" stroke="#1E2D20"/>
+    <line x1="0" y1="-156" x2="0" y2="156" stroke="#1E2D20"/>
+    <path d="M 0 -102 A 102 102 0 1 1 -88 51" stroke="#A9C96A" stroke-width="4" stroke-linecap="round"/>
+    <circle r="9" fill="#A9C96A"/>
+    <circle r="20" stroke="#A9C96A" stroke-opacity="0.35"/>
+  </g>
+
+  <rect x="72" y="544" width="382" height="78" rx="6" fill="#151D16" stroke="#263628"/>
+  <text x="92" y="574" fill="#A9C96A" font-family="monospace" font-size="13">PROSEDUR MCU ON-SITE HOTEL RUJUKAN</text>
+  <text x="92" y="600" fill="#84917F" font-family="monospace" font-size="12">Pilot &amp; Awak Kabin · Operasional Medan</text>
+
+  <rect x="498" y="106" width="654" height="330" rx="8" fill="#151D16" stroke="#273729"/>
+  <text x="524" y="140" fill="#A9C96A" font-family="monospace" font-size="12" letter-spacing="1.2">DAFTAR PEMERIKSAAN KRU — PROTOTIPE UI/UX</text>
+  <line x1="524" y1="154" x2="1126" y2="154" stroke="#253427"/>
+
+  <g font-family="monospace" font-size="11" fill="#84917F">
+    <text x="534" y="182">KODE UNIT</text>
+    <text x="670" y="182">KELOMPOK KRU</text>
+    <text x="860" y="182">TAHAP MCU</text>
+    <text x="1030" y="182">STATUS</text>
+  </g>
+  <line x1="524" y1="194" x2="1126" y2="194" stroke="#213023"/>
+
+  <g font-family="monospace" font-size="13">
+    <rect x="524" y="206" width="602" height="46" rx="5" fill="#0F1510" stroke="#223124"/>
+    <text x="538" y="234" fill="#E2E8DA">MCU-KRU-01</text>
+    <text x="670" y="234" fill="#E2E8DA">Pilot / Kokpit</text>
+    <text x="860" y="234" fill="#84917F">Rekap Medis</text>
+    <text x="1030" y="234" fill="#A9C96A">● LOLOS</text>
+
+    <rect x="524" y="262" width="602" height="46" rx="5" fill="#0F1510" stroke="#223124"/>
+    <text x="538" y="290" fill="#E2E8DA">MCU-KRU-02</text>
+    <text x="670" y="290" fill="#E2E8DA">Awak Kabin Senior</text>
+    <text x="860" y="290" fill="#84917F">Verifikasi SOP</text>
+    <text x="1030" y="290" fill="#A9C96A">● LOLOS</text>
+
+    <rect x="524" y="318" width="602" height="46" rx="5" fill="#0F1510" stroke="#223124"/>
+    <text x="538" y="346" fill="#E2E8DA">MCU-KRU-03</text>
+    <text x="670" y="346" fill="#E2E8DA">Operasional Kabin</text>
+    <text x="860" y="346" fill="#84917F">Pemeriksaan</text>
+    <text x="1030" y="346" fill="#D6A65C">● PROSES</text>
+
+    <rect x="524" y="374" width="602" height="46" rx="5" fill="#0F1510" stroke="#223124"/>
+    <text x="538" y="402" fill="#E2E8DA">MCU-LAP-01</text>
+    <text x="670" y="402" fill="#E2E8DA">Laporan Perusahaan</text>
+    <text x="860" y="402" fill="#84917F">Arsip Medis</text>
+    <text x="1030" y="402" fill="#A9C96A">● TERSIMPAN</text>
+  </g>
+
+  <g>
+    <rect x="498" y="456" width="206" height="190" rx="8" fill="#151D16" stroke="#273729"/>
+    <text x="520" y="490" fill="#84917F" font-family="monospace" font-size="11">TAHAP 01</text>
+    <text x="520" y="524" fill="#E2E8DA" font-family="sans-serif" font-weight="600" font-size="18">Kehadiran Kru</text>
+    <text x="520" y="556" fill="#84917F" font-family="monospace" font-size="12">Koordinasi hotel</text>
+    <text x="520" y="576" fill="#84917F" font-family="monospace" font-size="12">rujukan tepat</text>
+    <text x="520" y="596" fill="#84917F" font-family="monospace" font-size="12">jadwal terbang.</text>
+
+    <rect x="722" y="456" width="206" height="190" rx="8" fill="#151D16" stroke="#273729"/>
+    <text x="744" y="490" fill="#84917F" font-family="monospace" font-size="11">TAHAP 02</text>
+    <text x="744" y="524" fill="#E2E8DA" font-family="sans-serif" font-weight="600" font-size="18">Audit Medis</text>
+    <text x="744" y="556" fill="#84917F" font-family="monospace" font-size="12">Kepatuhan 100%</text>
+    <text x="744" y="576" fill="#84917F" font-family="monospace" font-size="12">standar selamat</text>
+    <text x="744" y="596" fill="#84917F" font-family="monospace" font-size="12">penerbangan.</text>
+
+    <rect x="946" y="456" width="206" height="190" rx="8" fill="#151D16" stroke="#A9C96A" stroke-opacity="0.55"/>
+    <text x="968" y="490" fill="#A9C96A" font-family="monospace" font-size="11">TAHAP 03</text>
+    <text x="968" y="524" fill="#E2E8DA" font-family="sans-serif" font-weight="600" font-size="18">Rekap Laporan</text>
+    <text x="968" y="556" fill="#84917F" font-family="monospace" font-size="12">Dokumentasi</text>
+    <text x="968" y="576" fill="#84917F" font-family="monospace" font-size="12">sistematis bagi</text>
+    <text x="968" y="596" fill="#84917F" font-family="monospace" font-size="12">perusahaan.</text>
+  </g>
+
+  <text x="48" y="698" fill="#84917F" font-family="monospace" font-size="12">SIPOLOGY // NODE-01 · RANCANGAN OPERASIONAL MCU PENERBANGAN</text>
+  <text x="1152" y="698" text-anchor="end" fill="#84917F" font-family="monospace" font-size="12">MASKAPAI GARUDA INDONESIA — MEDAN</text>
+</svg>

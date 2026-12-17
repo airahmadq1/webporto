@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <pattern id="grid-sm" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#18231A" stroke-width="1"/>
+    </pattern>
+    <pattern id="grid-lg" width="150" height="150" patternUnits="userSpaceOnUse">
+      <rect width="150" height="150" fill="url(#grid-sm)"/>
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#223225" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="glow1" cx="72%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#A9C96A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B100C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#0B100C"/>
+  <rect width="1200" height="750" fill="url(#grid-lg)"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+
+  <rect x="48" y="42" width="1104" height="44" rx="6" fill="#151D16" stroke="#273729"/>
+  <circle cx="72" cy="64" r="5" fill="#A9C96A"/>
+  <text x="90" y="69" fill="#E2E8DA" font-family="monospace" font-size="14" letter-spacing="1.2">FIELDGRID // SENSUS EKONOMI 2026 — WILAYAH MEDAN</text>
+  <text x="1126" y="69" text-anchor="end" fill="#A9C96A" font-family="monospace" font-size="13">TARGET: 100% TERCAPAI</text>
+
+  <rect x="48" y="106" width="690" height="540" rx="8" fill="#111812" stroke="#263628"/>
+  <text x="72" y="140" fill="#84917F" font-family="monospace" font-size="12" letter-spacing="1.2">PEMETAAN RUTE · BLOK PENUGASAN MEDAN</text>
+  <line x1="72" y1="154" x2="714" y2="154" stroke="#1F2D21"/>
+
+  <g stroke="#243527" stroke-width="1.5">
+    <rect x="96" y="190" width="130" height="90" rx="4" fill="#151E16"/>
+    <rect x="252" y="190" width="160" height="90" rx="4" fill="#151E16"/>
+    <rect x="438" y="190" width="130" height="90" rx="4" fill="#172319"/>
+    <rect x="594" y="190" width="104" height="90" rx="4" fill="#151E16"/>
+    <rect x="96" y="310" width="190" height="110" rx="4" fill="#172319"/>
+    <rect x="312" y="310" width="150" height="110" rx="4" fill="#151E16"/>
+    <rect x="488" y="310" width="210" height="110" rx="4" fill="#151E16"/>
+    <rect x="96" y="450" width="240" height="106" rx="4" fill="#151E16"/>
+    <rect x="362" y="450" width="170" height="106" rx="4" fill="#172319"/>
+    <rect x="558" y="450" width="140" height="106" rx="4" fill="#151E16"/>
+  </g>
+
+  <polyline points="160,235 332,235 503,235 503,365 387,365 191,365 191,503 447,503 628,503"
+    fill="none" stroke="#A9C96A" stroke-width="2.5" stroke-dasharray="6 5"/>
+
+  <g>
+    <circle cx="160" cy="235" r="8" fill="#0B100C" stroke="#A9C96A" stroke-width="2.5"/>
+    <circle cx="332" cy="235" r="7" fill="#A9C96A"/>
+    <circle cx="503" cy="235" r="7" fill="#A9C96A"/>
+    <circle cx="503" cy="365" r="7" fill="#A9C96A"/>
+    <circle cx="191" cy="365" r="7" fill="#A9C96A"/>
+    <circle cx="191" cy="503" r="7" fill="#A9C96A"/>
+    <circle cx="447" cy="503" r="10" fill="#A9C96A" fill-opacity="0.22"/>
+    <circle cx="447" cy="503" r="6" fill="#A9C96A"/>
+    <circle cx="628" cy="503" r="18" stroke="#A9C96A" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle cx="628" cy="503" r="6" fill="#A9C96A"/>
+  </g>
+
+  <g fill="#84917F" font-family="monospace" font-size="11">
+    <text x="110" y="214">BLOK-A1 · SELESAI</text>
+    <text x="266" y="214">BLOK-A2 · SELESAI</text>
+    <text x="450" y="214" fill="#A9C96A">BLOK-A3 · VALID</text>
+    <text x="110" y="334" fill="#A9C96A">BLOK-B1 · VALID</text>
+    <text x="326" y="334">BLOK-B2 · SELESAI</text>
+    <text x="502" y="334">BLOK-B3 · SELESAI</text>
+    <text x="110" y="474">BLOK-C1 · SELESAI</text>
+    <text x="374" y="474" fill="#A9C96A">BLOK-C2 · PROSES</text>
+    <text x="572" y="474">BLOK-C3 · 100%</text>
+  </g>
+
+  <rect x="72" y="582" width="642" height="44" rx="5" fill="#151D16" stroke="#233325"/>
+  <text x="90" y="609" fill="#E2E8DA" font-family="monospace" font-size="12">SISTEM: CAPI / FASIH + VERIFIKASI SILANG PAPI</text>
+  <text x="694" y="609" text-anchor="end" fill="#84917F" font-family="monospace" font-size="12">MEI – SEP 2026</text>
+
+  <rect x="758" y="106" width="394" height="256" rx="8" fill="#151D16" stroke="#273729"/>
+  <text x="782" y="140" fill="#A9C96A" font-family="monospace" font-size="12" letter-spacing="1.2">ALUR VALIDASI DATA</text>
+  <line x1="782" y1="154" x2="1128" y2="154" stroke="#253427"/>
+
+  <g font-family="monospace">
+    <rect x="782" y="172" width="346" height="46" rx="5" fill="#0F1510" stroke="#253527"/>
+    <text x="798" y="192" fill="#E2E8DA" font-size="13">01 · Wawancara &amp; Edukasi Responden</text>
+    <text x="798" y="209" fill="#84917F" font-size="11">Komunikasi persuasif &amp; jaminan kerahasiaan</text>
+
+    <rect x="782" y="232" width="346" height="46" rx="5" fill="#0F1510" stroke="#253527"/>
+    <text x="798" y="252" fill="#E2E8DA" font-size="13">02 · Pemeriksaan Silang Pra-Input</text>
+    <text x="798" y="269" fill="#84917F" font-size="11">Minimalkan kesalahan input (human error)</text>
+
+    <rect x="782" y="292" width="346" height="46" rx="5" fill="#0F1510" stroke="#A9C96A" stroke-opacity="0.5"/>
+    <text x="798" y="312" fill="#A9C96A" font-size="13">03 · Sinkronisasi CAPI / FASIH</text>
+    <text x="798" y="329" fill="#84917F" font-size="11">Target harian &amp; mingguan tercapai 100%</text>
+  </g>
+
+  <rect x="758" y="382" width="394" height="264" rx="8" fill="#151D16" stroke="#273729"/>
+  <text x="782" y="416" fill="#84917F" font-family="monospace" font-size="12" letter-spacing="1.2">CAPAIAN OPERASIONAL</text>
+  <line x1="782" y1="430" x2="1128" y2="430" stroke="#253427"/>
+
+  <text x="782" y="482" fill="#A9C96A" font-family="sans-serif" font-weight="700" font-size="52">100%</text>
+  <text x="782" y="508" fill="#E2E8DA" font-family="monospace" font-size="13">PENYELESAIAN TARGET HARIAN &amp; MINGGUAN</text>
+
+  <text x="782" y="552" fill="#84917F" font-family="monospace" font-size="11">KEPATUHAN SOP BPS</text>
+  <rect x="782" y="562" width="346" height="8" rx="4" fill="#0B100C"/>
+  <rect x="782" y="562" width="346" height="8" rx="4" fill="#A9C96A"/>
+
+  <text x="782" y="598" fill="#84917F" font-family="monospace" font-size="11">VERIFIKASI BASIS DATA CAPI/FASIH</text>
+  <rect x="782" y="608" width="346" height="8" rx="4" fill="#0B100C"/>
+  <rect x="782" y="608" width="346" height="8" rx="4" fill="#A9C96A" fill-opacity="0.82"/>
+
+  <text x="48" y="698" fill="#84917F" font-family="monospace" font-size="12">SIPOLOGY // NODE-01 · SKEMA OPERASIONAL PENDATAAN LAPANGAN</text>
+  <text x="1152" y="698" text-anchor="end" fill="#84917F" font-family="monospace" font-size="12">BADAN PUSAT STATISTIK — MEDAN</text>
+</svg>

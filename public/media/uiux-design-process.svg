@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#27382A"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="#0B100C"/>
+  <rect width="1200" height="750" fill="url(#dotgrid)"/>
+
+  <rect x="48" y="42" width="1104" height="44" rx="6" fill="#151D16" stroke="#273729"/>
+  <circle cx="72" cy="64" r="5" fill="#A9C96A"/>
+  <text x="90" y="69" fill="#E2E8DA" font-family="monospace" font-size="14" letter-spacing="1.2">SISTEM DESAIN // ARSITEKTUR KOMPONEN &amp; TOKEN UI/UX</text>
+  <text x="1126" y="69" text-anchor="end" fill="#84917F" font-family="monospace" font-size="13">FIGMA · SKETCH · TOKEN</text>
+
+  <rect x="48" y="108" width="330" height="538" rx="8" fill="#151D16" stroke="#273729"/>
+  <text x="72" y="142" fill="#A9C96A" font-family="monospace" font-size="12" letter-spacing="1.2">PALET WARNA · NODE-01</text>
+  <line x1="72" y1="156" x2="354" y2="156" stroke="#243426"/>
+
+  <g font-family="monospace">
+    <rect x="72" y="176" width="54" height="54" rx="6" fill="#0B100C" stroke="#314434"/>
+    <text x="142" y="198" fill="#E2E8DA" font-size="13">Latar Konsol</text>
+    <text x="142" y="218" fill="#84917F" font-size="12">#0B100C · Latar Utama</text>
+
+    <rect x="72" y="246" width="54" height="54" rx="6" fill="#151D16" stroke="#314434"/>
+    <text x="142" y="268" fill="#E2E8DA" font-size="13">Panel Hijau</text>
+    <text x="142" y="288" fill="#84917F" font-size="12">#151D16 · Permukaan</text>
+
+    <rect x="72" y="316" width="54" height="54" rx="6" fill="#A9C96A"/>
+    <text x="142" y="338" fill="#E2E8DA" font-size="13">Aksen Fosfor</text>
+    <text x="142" y="358" fill="#A9C96A" font-size="12">#A9C96A · Status Aktif</text>
+
+    <rect x="72" y="386" width="54" height="54" rx="6" fill="#E2E8DA"/>
+    <text x="142" y="408" fill="#E2E8DA" font-size="13">Putih Terminal</text>
+    <text x="142" y="428" fill="#84917F" font-size="12">#E2E8DA · Teks Utama</text>
+
+    <rect x="72" y="456" width="54" height="54" rx="6" fill="#84917F"/>
+    <text x="142" y="478" fill="#E2E8DA" font-size="13">Teks Sekunder</text>
+    <text x="142" y="498" fill="#84917F" font-size="12">#84917F · Metadata</text>
+
+    <rect x="72" y="526" width="54" height="54" rx="6" fill="#D6A65C"/>
+    <text x="142" y="548" fill="#E2E8DA" font-size="13">Sinyal Amber</text>
+    <text x="142" y="568" fill="#D6A65C" font-size="12">#D6A65C · Penanda</text>
+  </g>
+
+  <rect x="400" y="108" width="752" height="538" rx="8" fill="#111812" stroke="#273729"/>
+  <text x="426" y="142" fill="#84917F" font-family="monospace" font-size="12" letter-spacing="1.1">RANCANGAN TATA LETAK · 3 PANEL DESKTOP (≥1280PX)</text>
+  <line x1="426" y1="156" x2="1126" y2="156" stroke="#202E22"/>
+
+  <rect x="426" y="180" width="700" height="34" rx="5" fill="#151D16" stroke="#2B3D2E"/>
+  <circle cx="446" cy="197" r="4.5" fill="#A9C96A"/>
+  <text x="462" y="201" fill="#E2E8DA" font-family="monospace" font-size="11">S/01 · SIPOLOGY // NODE-01</text>
+  <text x="1110" y="201" text-anchor="end" fill="#84917F" font-family="monospace" font-size="11">/proyek · Ctrl+K</text>
+
+  <rect x="426" y="226" width="144" height="314" rx="6" fill="#151D16" stroke="#273729"/>
+  <text x="440" y="250" fill="#84917F" font-family="monospace" font-size="10">DIREKTORI</text>
+  <rect x="438" y="264" width="120" height="24" rx="4" fill="#1E2C20" stroke="#A9C96A" stroke-opacity="0.6"/>
+  <text x="448" y="280" fill="#A9C96A" font-family="monospace" font-size="10">00 BERANDA</text>
+  <rect x="438" y="298" width="120" height="20" rx="3" fill="#0F1510"/>
+  <rect x="438" y="326" width="120" height="20" rx="3" fill="#0F1510"/>
+  <rect x="438" y="354" width="120" height="20" rx="3" fill="#0F1510"/>
+  <rect x="438" y="382" width="120" height="20" rx="3" fill="#0F1510"/>
+  <rect x="438" y="410" width="120" height="20" rx="3" fill="#0F1510"/>
+
+  <rect x="582" y="226" width="368" height="314" rx="6" fill="#0E140F" stroke="#2B3D2E"/>
+  <text x="600" y="250" fill="#A9C96A" font-family="monospace" font-size="10">RUANG KERJA UTAMA</text>
+  <rect x="600" y="266" width="210" height="18" rx="3" fill="#E2E8DA" fill-opacity="0.85"/>
+  <rect x="600" y="294" width="320" height="10" rx="2" fill="#84917F" fill-opacity="0.45"/>
+  <rect x="600" y="312" width="280" height="10" rx="2" fill="#84917F" fill-opacity="0.3"/>
+
+  <rect x="600" y="340" width="158" height="96" rx="5" fill="#151D16" stroke="#2A3B2D"/>
+  <rect x="772" y="340" width="158" height="96" rx="5" fill="#151D16" stroke="#2A3B2D"/>
+  <rect x="600" y="450" width="330" height="72" rx="5" fill="#151D16" stroke="#A9C96A" stroke-opacity="0.45"/>
+  <text x="616" y="480" fill="#E2E8DA" font-family="monospace" font-size="11">KISI KOMPONEN INTERAKTIF</text>
+  <text x="616" y="502" fill="#84917F" font-family="monospace" font-size="10">Skala 4/8px · Aksesibilitas WCAG AA</text>
+
+  <rect x="962" y="226" width="164" height="314" rx="6" fill="#151D16" stroke="#273729"/>
+  <text x="976" y="250" fill="#84917F" font-family="monospace" font-size="10">RINGKASAN</text>
+  <rect x="976" y="268" width="136" height="58" rx="4" fill="#0E140F" stroke="#253427"/>
+  <rect x="976" y="340" width="136" height="12" rx="2" fill="#2A3B2D"/>
+  <rect x="976" y="362" width="110" height="10" rx="2" fill="#223024"/>
+  <rect x="976" y="388" width="136" height="12" rx="2" fill="#2A3B2D"/>
+  <rect x="976" y="410" width="96" height="10" rx="2" fill="#223024"/>
+  <rect x="976" y="492" width="136" height="32" rx="4" fill="#A9C96A"/>
+  <text x="1044" y="512" text-anchor="middle" fill="#0B100C" font-family="monospace" font-weight="700" font-size="10">BUKA DETAIL</text>
+
+  <rect x="426" y="552" width="700" height="28" rx="4" fill="#151D16" stroke="#273729"/>
+  <text x="442" y="570" fill="#84917F" font-family="monospace" font-size="10">STATUS: SIAP · RESPONSIF: 360px → 1440px+</text>
+
+  <text x="426" y="618" fill="#E2E8DA" font-family="sans-serif" font-weight="600" font-size="15">Space Grotesk</text>
+  <text x="570" y="618" fill="#84917F" font-family="sans-serif" font-size="15">· IBM Plex Sans</text>
+  <text x="720" y="618" fill="#A9C96A" font-family="monospace" font-size="14">· IBM Plex Mono</text>
+
+  <text x="48" y="698" fill="#84917F" font-family="monospace" font-size="12">SIPOLOGY // NODE-01 · RANCANGAN WIREFRAME &amp; SISTEM DESAIN UI/UX</text>
+  <text x="1152" y="698" text-anchor="end" fill="#84917F" font-family="monospace" font-size="12">NAVIGASI VISUAL UTAMA</text>
+</svg>
